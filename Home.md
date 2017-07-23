@@ -18,7 +18,7 @@ npm install -g dcr-mutt
 
 # s3_website
 
-[s3_website](/markbirbeck/s3_website)
+[dcr-s3_website](/markbirbeck/s3_website)
 
 ```shell
 npm install -g dcr-s3_website
